@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Download target for incoming MMS PDUs + send PDUs (Mms*Receiver/MmsSender) -->
+    <cache-path name="mms" path="mms/" />
+    <!-- Only individual incoming targets receive temporary telephony URI grants. -->
+    <files-path name="incoming_mms" path="pending_mms/" />
+    <!-- Camera capture target for the composer attach flow -->
+    <cache-path name="camera" path="camera/" />
+    <!-- Downloaded APK updates for in-app install -->
+    <cache-path name="updates" path="updates/" />
+</paths>
